@@ -5,9 +5,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // The entry: a single funny, specific sentence about the codebase's vibe —
-// the habit (one sentence per repo), the naming, the judge that never laughs.
+// the habit (one sentence per repo), the fortune-cookie naming, and the
+// judge that reads them all and never laughs.
 const LINE =
-  "My codebase is twenty tiny repos, each holding a single sentence like a fortune cookie, all wired to the same judge that never laughs.";
+  "My codebase is thirty tiny repos, each holding a single sentence like a fortune cookie, all judged by the same model that never laughs.";
 
 // The gate: 1 to 199 characters, a single line, nothing else.
 const chars = [...LINE].length;
